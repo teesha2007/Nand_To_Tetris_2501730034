@@ -2,7 +2,7 @@
 Hack assembler: .asm -> .hack
 Usage: python assembler.py Prog.asm
 
-K = 01
+K = 34
 Extra feature: Save labels and variables with their addresses in symbols.txt.
 """
 
