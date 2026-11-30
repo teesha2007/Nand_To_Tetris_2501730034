@@ -1,4 +1,4 @@
-// Box.asm (K = 01)
+// Box.asm (K = 34)
 // Box starts at row 1, is 20 rows tall and 4 words (64 pixels) wide.
 // Start address = SCREEN + 32*1 = 16384 + 32 = 16416
 
