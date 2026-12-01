@@ -1,5 +1,5 @@
 // Box.asm (K = 34)
-// Box starts at row 1, is 20 rows tall and 4 words (64 pixels) wide.
+// Box starts at row 1, is 34 rows tall and 4 words (64 pixels) wide.
 // Start address = SCREEN + 32*1 = 16384 + 32 = 16416
 
 (LOOP)
@@ -21,8 +21,8 @@
     M=-1
 
 (DRAW)
-    // Set total number of rows to 20
-    @20
+    // Set total number of rows to 34
+    @34
     D=A
     @rows
     M=D
