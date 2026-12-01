@@ -1,6 +1,6 @@
 // Box.asm (K = 34)
-// Box starts at row 1, is 34 rows tall and 4 words (64 pixels) wide.
-// Start address = SCREEN + 32*1 = 16384 + 32 = 16416
+// Box starts at row 34, is 20 rows tall and 4 words (64 pixels) wide.
+// Start address = SCREEN + 32*34 = 16384 + 1088 = 17472
 
 (LOOP)
     // Check whether any key is pressed
@@ -27,8 +27,8 @@
     @rows
     M=D
 
-    // Set starting screen address to row 1
-    @16416
+    // Set starting screen address to row 34
+    @17472
     D=A
     @addr
     M=D
